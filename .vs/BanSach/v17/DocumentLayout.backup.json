@@ -1,0 +1,829 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAn-QuanLyNhaSach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|d:\\doan-quanlynhasach\\bansach\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\sanphams\\addnhaxuatban.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\sanphams\\addnhaxuatban.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\sanphams\\addauthor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\sanphams\\addauthor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\home\\policy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\home\\policy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\home\\feedback.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\home\\feedback.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\controllers\\danhgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\controllers\\danhgiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\profilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\profilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\proceedpaymentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\proceedpaymentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\prereceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\prereceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\itempayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\itempayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\editaccountmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\editaccountmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\createreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\createreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\models\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\models\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\account\\_profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\account\\_profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_layout_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_layout_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\scripts\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\scripts\\bootstrap.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\scripts\\jquery-3.4.1.intellisense.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\scripts\\jquery-3.4.1.intellisense.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\scripts\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\scripts\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_invoicepreview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_invoicepreview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\khachhang\\inforegister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\khachhang\\inforegister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\scripts\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\scripts\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_layout_account_actions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_layout_account_actions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_layout_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_layout_home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_layout_cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_layout_cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\shared\\_layout_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\shared\\_layout_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|D:\\DoAn-QuanLyNhaSach\\bansach\\content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{294EA7C3-1130-4BC2-B7BA-735C8C0B4616}|BanSach\\BanSach.csproj|solutionrelative:bansach\\content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddAuthor.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\AddAuthor.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\SanPhams\\AddAuthor.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\AddAuthor.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\SanPhams\\AddAuthor.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-15T15:15:31.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddNhaXuatBAN.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\AddNhaXuatBAN.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\SanPhams\\AddNhaXuatBAN.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\AddNhaXuatBAN.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\SanPhams\\AddNhaXuatBAN.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-29T03:29:07.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\SanPhams\\Create.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Create.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\SanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T05:47:28.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:40:44.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:40:28.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Policy.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Policy.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Home\\Policy.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Policy.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Home\\Policy.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-04T14:57:14.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Feedback.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Feedback.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Home\\Feedback.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Feedback.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Home\\Feedback.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAD+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-04T14:57:14.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Error.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Home\\Error.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\Error.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Home\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-04T14:57:14.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-04T14:57:14.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "BanSach\\Controllers\\KhachHangController.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "BanSach\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:23:04.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BanSach\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BanSach\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:22:35.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HoaDonController.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\HoaDonController.cs",
+              "RelativeDocumentMoniker": "BanSach\\Controllers\\HoaDonController.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\HoaDonController.cs",
+              "RelativeToolTip": "BanSach\\Controllers\\HoaDonController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T14:57:16.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DanhGiaController.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\DanhGiaController.cs",
+              "RelativeDocumentMoniker": "BanSach\\Controllers\\DanhGiaController.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Controllers\\DanhGiaController.cs",
+              "RelativeToolTip": "BanSach\\Controllers\\DanhGiaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T14:57:14.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "BanSach\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "BanSach\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:23:27.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "BanSach\\App_Start\\FilterConfig.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "BanSach\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:23:21.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "BanSach\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "BanSach\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:23:14.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\RegisterModel.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "BanSach\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T03:28:41.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProfileModel.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ProfileModel.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\ProfileModel.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ProfileModel.cs",
+              "RelativeToolTip": "BanSach\\Models\\ProfileModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T03:28:38.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProceedPaymentModel.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ProceedPaymentModel.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\ProceedPaymentModel.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ProceedPaymentModel.cs",
+              "RelativeToolTip": "BanSach\\Models\\ProceedPaymentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T03:28:32.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PreReceipt.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\PreReceipt.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\PreReceipt.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\PreReceipt.cs",
+              "RelativeToolTip": "BanSach\\Models\\PreReceipt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T03:28:30.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemPayment.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ItemPayment.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\ItemPayment.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\ItemPayment.cs",
+              "RelativeToolTip": "BanSach\\Models\\ItemPayment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T03:06:32.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InvoiceDetail.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\InvoiceDetail.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\InvoiceDetail.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\InvoiceDetail.cs",
+              "RelativeToolTip": "BanSach\\Models\\InvoiceDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:21:56.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EditAccountModel.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\EditAccountModel.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\EditAccountModel.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\EditAccountModel.cs",
+              "RelativeToolTip": "BanSach\\Models\\EditAccountModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T15:14:45.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerModel.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\CustomerModel.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\CustomerModel.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\CustomerModel.cs",
+              "RelativeToolTip": "BanSach\\Models\\CustomerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T15:11:53.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateReceipt.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\CreateReceipt.cs",
+              "RelativeDocumentMoniker": "BanSach\\Models\\CreateReceipt.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\CreateReceipt.cs",
+              "RelativeToolTip": "BanSach\\Models\\CreateReceipt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T02:23:43.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Model.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\Model.edmx",
+              "RelativeDocumentMoniker": "BanSach\\Models\\Model.edmx",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Models\\Model.edmx [Diagram1]",
+              "RelativeToolTip": "BanSach\\Models\\Model.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-10-15T03:28:10.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:42:26.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Web.config",
+              "RelativeDocumentMoniker": "BanSach\\Web.config",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Web.config",
+              "RelativeToolTip": "BanSach\\Web.config",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD8AAADsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-04T14:57:16.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Profile.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\_Profile.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Account\\_Profile.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\_Profile.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Account\\_Profile.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-15T03:29:21.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout_Admin.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Admin.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_Layout_Admin.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Admin.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_Layout_Admin.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAKoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-15T15:04:31.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T05:44:28.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Web.config",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Web.config",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Web.config",
+              "RelativeToolTip": "BanSach\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-15T03:18:00.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\KhachHangs\\Create.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\KhachHangs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T05:45:59.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\packages.config",
+              "RelativeDocumentMoniker": "BanSach\\packages.config",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\packages.config",
+              "RelativeToolTip": "BanSach\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-05T03:00:13.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Global.asax.cs",
+              "RelativeDocumentMoniker": "BanSach\\Global.asax.cs",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Global.asax.cs",
+              "RelativeToolTip": "BanSach\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-05T03:00:24.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:32:42.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "bootstrap.js",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\bootstrap.js",
+              "RelativeDocumentMoniker": "BanSach\\Scripts\\bootstrap.js",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\bootstrap.js",
+              "RelativeToolTip": "BanSach\\Scripts\\bootstrap.js",
+              "ViewState": "AgIAAAAJAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-10-15T15:14:05.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "jquery-3.4.1.intellisense.js",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\jquery-3.4.1.intellisense.js",
+              "RelativeDocumentMoniker": "BanSach\\Scripts\\jquery-3.4.1.intellisense.js",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\jquery-3.4.1.intellisense.js",
+              "RelativeToolTip": "BanSach\\Scripts\\jquery-3.4.1.intellisense.js",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-10-15T15:14:36.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "bootstrap.min.js",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\bootstrap.min.js",
+              "RelativeDocumentMoniker": "BanSach\\Scripts\\bootstrap.min.js",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\bootstrap.min.js",
+              "RelativeToolTip": "BanSach\\Scripts\\bootstrap.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-10-15T15:14:33.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_Layout_Account_Actions.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Account_Actions.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_Layout_Account_Actions.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Account_Actions.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_Layout_Account_Actions.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAFUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:32:56.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_InvoicePreview.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_InvoicePreview.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_InvoicePreview.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_InvoicePreview.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_InvoicePreview.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:32:46.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "InfoRegister.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHang\\InfoRegister.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\KhachHang\\InfoRegister.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHang\\InfoRegister.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\KhachHang\\InfoRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T03:06:41.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "jquery.validate.unobtrusive.js",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\jquery.validate.unobtrusive.js",
+              "RelativeDocumentMoniker": "BanSach\\Scripts\\jquery.validate.unobtrusive.js",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Scripts\\jquery.validate.unobtrusive.js",
+              "RelativeToolTip": "BanSach\\Scripts\\jquery.validate.unobtrusive.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-10-15T03:23:09.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_Layout_Home.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Home.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_Layout_Home.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Home.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_Layout_Home.cshtml",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAAACgBAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:32:15.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Account\\Register.cshtml",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T05:45:23.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Layout_Cart.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Cart.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_Layout_Cart.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Cart.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_Layout_Cart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAANIAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:42:40.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\KhachHangs\\Delete.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\KhachHangs\\Delete.cshtml",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T03:06:48.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Layout_Footer.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Footer.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\Shared\\_Layout_Footer.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\Shared\\_Layout_Footer.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\Shared\\_Layout_Footer.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:36:11.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\GioHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanSach\\Views\\GioHang\\Index.cshtml",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Views\\GioHang\\Index.cshtml",
+              "RelativeToolTip": "BanSach\\Views\\GioHang\\Index.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-05T02:23:57.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Content\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "BanSach\\Content\\bootstrap.min.css",
+              "ToolTip": "D:\\DoAn-QuanLyNhaSach\\BanSach\\Content\\bootstrap.min.css",
+              "RelativeToolTip": "BanSach\\Content\\bootstrap.min.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-10-05T02:21:42.086Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

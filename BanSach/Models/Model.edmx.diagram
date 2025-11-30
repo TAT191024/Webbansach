@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="45f6fe4e63a648afbadabe914a7ded04" Name="Diagram1" ZoomLevel="44">
+        <EntityTypeShape EntityType="NHASACHModel.Admin" Width="1.5" PointX="15.125" PointY="6.25" />
+        <EntityTypeShape EntityType="NHASACHModel.DanhGiaSach" Width="1.5" PointX="5.25" PointY="5.375" />
+        <EntityTypeShape EntityType="NHASACHModel.GioHang" Width="1.5" PointX="6.375" PointY="0.625" />
+        <EntityTypeShape EntityType="NHASACHModel.HoaDon" Width="1.5" PointX="10.5" PointY="1.75" />
+        <EntityTypeShape EntityType="NHASACHModel.KhachHang" Width="1.5" PointX="7.75" PointY="6.375" />
+        <EntityTypeShape EntityType="NHASACHModel.LoaiSach" Width="1.5" PointX="0.75" PointY="8.25" />
+        <EntityTypeShape EntityType="NHASACHModel.NhaXuatBan" Width="1.5" PointX="0.75" PointY="2" />
+        <EntityTypeShape EntityType="NHASACHModel.SanPham" Width="1.5" PointX="3" PointY="4.625" />
+        <EntityTypeShape EntityType="NHASACHModel.TacGia" Width="1.5" PointX="0.75" PointY="5.5" />
+        <EntityTypeShape EntityType="NHASACHModel.TaiKhoan" Width="1.5" PointX="11.875" PointY="6.375" />
+        <AssociationConnector Association="NHASACHModel.FK_Admin_TaiKhoan" />
+        <AssociationConnector Association="NHASACHModel.FK_DanhGiaSach_KhachHang" />
+        <AssociationConnector Association="NHASACHModel.FK_DanhGiaSach_SanPham" />
+        <AssociationConnector Association="NHASACHModel.FK_GioHang_HoaDon1" />
+        <AssociationConnector Association="NHASACHModel.FK_GioHang_KhachHang" />
+        <AssociationConnector Association="NHASACHModel.FK_GioHang_SanPham" />
+        <AssociationConnector Association="NHASACHModel.FK_KhachHang_TaiKhoan" />
+        <AssociationConnector Association="NHASACHModel.FK_SanPham_LoaiSach" />
+        <AssociationConnector Association="NHASACHModel.FK_SanPham_NhaXuatBan" />
+        <AssociationConnector Association="NHASACHModel.FK_SanPham_TacGia" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
